@@ -1,0 +1,7 @@
+# Configuracion privada
+/config/database.php
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db
