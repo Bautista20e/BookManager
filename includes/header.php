@@ -25,9 +25,14 @@ $baseUrl = (strpos($host, 'localhost') !== false)
         }
 
         .sidebar {
-            min-height: calc(100vh - 56px);
-            background-color: #212529;
-        }
+    min-height: calc(100vh - 56px);
+    background: linear-gradient(
+        180deg,
+        #1e2f6f 0%,
+        #22439a 50%,
+        #2f66e8 100%
+    );
+}
 
         .sidebar a {
             color: #ced4da;
