@@ -160,7 +160,7 @@ require_once __DIR__ . "/includes/header.php";
                     consulta sus datos y realiza modificaciones.
                 </p>
 
-                <a href="/BookManager/views/tiendas/index.php"
+                <a href="<?= $baseUrl ?>/views/tiendas/index.php"
                    class="btn btn-primary">
                     Administrar tiendas →
                 </a>
@@ -184,7 +184,7 @@ require_once __DIR__ . "/includes/header.php";
                     y administra la información de cada título.
                 </p>
 
-                <a href="/BookManager/views/titulos/index.php"
+                <a href="<?= $baseUrl ?>/views/titulos/index.php"
                    class="btn btn-success">
                     Administrar títulos →
                 </a>
